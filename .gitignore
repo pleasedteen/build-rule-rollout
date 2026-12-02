@@ -1,0 +1,7 @@
+node_modules/
+dist/
+data/runtime/
+.verify-work/
+*.log
+npm-debug.log*
+.DS_Store

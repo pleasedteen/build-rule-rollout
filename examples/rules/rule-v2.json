@@ -1,0 +1,23 @@
+{
+  "version": "v2",
+  "name": "第一轮发布：特性分支升级 + jar 校验加严",
+  "description": "feature/* 构建级别 L1 -> L2；jar 制品校验 V2 -> V3。",
+  "publishedAt": "2026-11-10T00:00:00.000Z",
+  "build": {
+    "defaultLevel": "BUILD_LEVEL_1",
+    "branches": [
+      { "pattern": "main", "level": "BUILD_LEVEL_3" },
+      { "pattern": "release/*", "level": "BUILD_LEVEL_3" },
+      { "pattern": "develop", "level": "BUILD_LEVEL_2" },
+      { "pattern": "feature/*", "level": "BUILD_LEVEL_2" }
+    ]
+  },
+  "validation": {
+    "defaultLevel": "VALIDATE_LEVEL_1",
+    "artifactTypes": [
+      { "type": "docker-image", "level": "VALIDATE_LEVEL_2" },
+      { "type": "jar", "level": "VALIDATE_LEVEL_3" },
+      { "type": "npm-package", "level": "VALIDATE_LEVEL_1" }
+    ]
+  }
+}

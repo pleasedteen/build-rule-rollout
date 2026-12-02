@@ -1,0 +1,23 @@
+{
+  "version": "v4",
+  "name": "第三轮发布：发布分支/开发分支升级 + npm 校验加严",
+  "description": "release/* 构建 L3 -> L4；develop 构建 L2 -> L3；npm-package 校验 V1 -> V2。",
+  "publishedAt": "2026-11-28T00:00:00.000Z",
+  "build": {
+    "defaultLevel": "BUILD_LEVEL_1",
+    "branches": [
+      { "pattern": "main", "level": "BUILD_LEVEL_4" },
+      { "pattern": "release/*", "level": "BUILD_LEVEL_4" },
+      { "pattern": "develop", "level": "BUILD_LEVEL_3" },
+      { "pattern": "feature/*", "level": "BUILD_LEVEL_2" }
+    ]
+  },
+  "validation": {
+    "defaultLevel": "VALIDATE_LEVEL_1",
+    "artifactTypes": [
+      { "type": "docker-image", "level": "VALIDATE_LEVEL_3" },
+      { "type": "jar", "level": "VALIDATE_LEVEL_3" },
+      { "type": "npm-package", "level": "VALIDATE_LEVEL_2" }
+    ]
+  }
+}

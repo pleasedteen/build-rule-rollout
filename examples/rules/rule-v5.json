@@ -1,0 +1,23 @@
+{
+  "version": "v5",
+  "name": "回退演练用新版本：特性分支与制品校验全面加严",
+  "description": "feature/* 构建 L2 -> L4；docker-image 与 jar 校验均升级到 V4。用于演练「发布中回退」。",
+  "publishedAt": "2026-12-01T00:00:00.000Z",
+  "build": {
+    "defaultLevel": "BUILD_LEVEL_1",
+    "branches": [
+      { "pattern": "main", "level": "BUILD_LEVEL_4" },
+      { "pattern": "release/*", "level": "BUILD_LEVEL_4" },
+      { "pattern": "develop", "level": "BUILD_LEVEL_3" },
+      { "pattern": "feature/*", "level": "BUILD_LEVEL_4" }
+    ]
+  },
+  "validation": {
+    "defaultLevel": "VALIDATE_LEVEL_1",
+    "artifactTypes": [
+      { "type": "docker-image", "level": "VALIDATE_LEVEL_4" },
+      { "type": "jar", "level": "VALIDATE_LEVEL_4" },
+      { "type": "npm-package", "level": "VALIDATE_LEVEL_2" }
+    ]
+  }
+}

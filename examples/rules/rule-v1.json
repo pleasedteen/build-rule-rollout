@@ -1,0 +1,23 @@
+{
+  "version": "v1",
+  "name": "基线规则（本轮开始前各入口启用）",
+  "description": "值班平台初始规则：主干全量构建 L3，特性分支轻量构建 L1；制品校验 jar/docker 为 V2，npm 为 V1。",
+  "publishedAt": "2026-11-01T00:00:00.000Z",
+  "build": {
+    "defaultLevel": "BUILD_LEVEL_1",
+    "branches": [
+      { "pattern": "main", "level": "BUILD_LEVEL_3" },
+      { "pattern": "release/*", "level": "BUILD_LEVEL_3" },
+      { "pattern": "develop", "level": "BUILD_LEVEL_2" },
+      { "pattern": "feature/*", "level": "BUILD_LEVEL_1" }
+    ]
+  },
+  "validation": {
+    "defaultLevel": "VALIDATE_LEVEL_1",
+    "artifactTypes": [
+      { "type": "docker-image", "level": "VALIDATE_LEVEL_2" },
+      { "type": "jar", "level": "VALIDATE_LEVEL_2" },
+      { "type": "npm-package", "level": "VALIDATE_LEVEL_1" }
+    ]
+  }
+}

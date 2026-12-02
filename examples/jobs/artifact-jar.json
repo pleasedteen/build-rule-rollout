@@ -1,0 +1,4 @@
+{
+  "artifactType": "jar",
+  "note": "制品补交样例：POST /api/jobs/<jobId>/artifact 使用此 body。"
+}

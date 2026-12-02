@@ -1,0 +1,6 @@
+{
+  "jobId": "SAMPLE-JOB-RELEASE-0001",
+  "branch": "release/2026-12",
+  "artifactType": "jar",
+  "note": "样例接单并附带制品类型：v1 下 release/* 构建 BUILD_LEVEL_3，jar 校验 VALIDATE_LEVEL_2。"
+}

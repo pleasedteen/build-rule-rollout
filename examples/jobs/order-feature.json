@@ -1,0 +1,5 @@
+{
+  "jobId": "SAMPLE-JOB-FEATURE-0001",
+  "branch": "feature/payment-refund",
+  "note": "样例接单：特性分支。v1 规则下构建级别应为 BUILD_LEVEL_1；绑定版本 v1。"
+}

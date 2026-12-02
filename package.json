@@ -1,0 +1,28 @@
+{
+  "name": "internal-build-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "内部构建平台：多接单入口分批更新构建规则，入口按接单版本定构建级别，独立执行服务按同一版本定校验级别",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=18.17"
+  },
+  "main": "dist/cli.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "preverify": "npm run build",
+    "verify": "node scripts/verify.cjs",
+    "test": "npm run verify",
+    "start:coordinator": "node dist/services/coordinator.js",
+    "start:entry": "node dist/services/entry.js",
+    "start:executor": "node dist/services/executor.js",
+    "cli": "node dist/cli.js",
+    "start:all": "bash scripts/start-all.sh",
+    "stop:all": "bash scripts/stop-all.sh",
+    "verify:sh": "bash verify.sh"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}

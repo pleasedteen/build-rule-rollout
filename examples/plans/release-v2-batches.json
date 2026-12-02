@@ -1,0 +1,9 @@
+{
+  "targetVersion": "v2",
+  "createdBy": "oncall-zhang",
+  "note": "样例分批发布计划：先放行 entry-a，再同时放行 entry-b 与 entry-c。",
+  "batches": [
+    { "id": "b1", "name": "第一批：灰度入口 entry-a", "entryIds": ["entry-a"] },
+    { "id": "b2", "name": "第二批：其余入口", "entryIds": ["entry-b", "entry-c"] }
+  ]
+}

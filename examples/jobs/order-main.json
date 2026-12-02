@@ -1,0 +1,5 @@
+{
+  "jobId": "SAMPLE-JOB-MAIN-0001",
+  "branch": "main",
+  "note": "样例接单：主干。v1 规则下构建级别应为 BUILD_LEVEL_3；绑定版本 v1。"
+}
